@@ -13,3 +13,5 @@ __pycache__/
 .vscode/
 *.swp
 EOF
+#terminal logs
+terminal_logs/
