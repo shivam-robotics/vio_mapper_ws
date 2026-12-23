@@ -1,0 +1,15 @@
+#ROS2 build & runtime artifacts
+build/
+install/
+log/
+#Python virtual environments
+venv/  
+.venv/
+__pycache__/
+*.pyc
+
+#OS & IDE files 
+.DS_Store
+.vscode/
+*.swp
+EOF
